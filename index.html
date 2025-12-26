@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Student Management System</h2>
+
+<form id="formId">
+    <input type="text" id="name" placeholder="Name" required>
+    <input type="number" id="rollNo" placeholder="Roll No" required>
+    <input type="text" id="course" placeholder="Course" required>
+    <input type="email" id="email" placeholder="Email" required>
+    <button type="submit">Submit</button>
+</form>
+
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Roll No</th>
+            <th>Course</th>
+            <th>Email</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody id="StudentTable"></tbody>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>
